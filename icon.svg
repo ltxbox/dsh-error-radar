@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- 报错雷达：雷达圈 + 扫描线 + 一个红色的告警回波。构图 18–28 单位，四周留白，透明底。 -->
+  <defs>
+    <linearGradient id="radar-sweep" x1="17" y1="21" x2="27.65" y2="13.54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M17 21 L17 8 A13 13 0 0 1 27.65 13.54 Z" fill="url(#radar-sweep)"/>
+  <g fill="none" stroke="#3B82F6" stroke-linecap="round">
+    <circle cx="17" cy="21" r="13" stroke-width="1.6" stroke-opacity="0.28"/>
+    <circle cx="17" cy="21" r="8.5" stroke-width="1.6" stroke-opacity="0.48"/>
+    <circle cx="17" cy="21" r="4" stroke-width="1.8" stroke-opacity="0.85"/>
+  </g>
+  <path d="M17 21 L26.4 10.1" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="23.4" cy="14.7" r="4.3" fill="none" stroke="#EF4444" stroke-width="1.1" stroke-opacity="0.45"/>
+  <circle cx="23.4" cy="14.7" r="2.1" fill="#EF4444"/>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "name": "dsh-error-radar",
+  "version": "0.2.0",
+  "description": "盯 DSH 宿主日志，按签名去重成报错清单；出现新报错时在预算内自动开一轮 agent 会话来定位并修。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "error",
+    "logs",
+    "radar"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ltxbox/dsh-error-radar.git"
+  },
+  "homepage": "https://github.com/ltxbox/dsh-error-radar#readme",
+  "bugs": {
+    "url": "https://github.com/ltxbox/dsh-error-radar/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

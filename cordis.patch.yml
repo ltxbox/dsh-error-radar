@@ -1,0 +1,16 @@
+# 报错雷达的入口行：只插一条 Host 插件行。
+# config 里显式写出默认值，是为了让人在 Plugin Manager / profile 的 patch 里一眼看到
+# 有哪些旋钮、当前值是什么；代码里另有同名兜底（见 lib/radar.js DEFAULT_CONFIG）。
+- insert:
+    - id: dsh-error-radar
+      name: dsh-error-radar
+      config:
+        enabled: true
+        autoFix: true
+        maxFixesPerDay: 3
+        minGapMinutes: 30
+        pollSeconds: 30
+        watchHostLogs: true
+        # 追加到内置忽略表（ACP/远程域/版本探测等）后面的正则；空数组 = 只用内置规则。
+        # 字符串写法，逐条 new RegExp(规则, 'i')，匹配到的报错只计数、不列、不自动修。
+        ignorePatterns: []

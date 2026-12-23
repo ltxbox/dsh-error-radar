@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Error radar",
+    "description": "Watches the DSH host logs, groups errors and warnings by a normalized signature, and lists them through errors_digest. Historical errors found on the first run are archived, and built-in ignore patterns only count recurring environment noise (ACP, remote domain, version probes); only a new error-level signature can start one repair session within budget (up to three rounds a day, at least thirty minutes apart, one round per signature per twenty-four hours). errors_mark_fixed marks an entry as fixed. Without the host session service, new errors are written to ~/.dsh-error-radar/pending.md instead."
+  }
+}
